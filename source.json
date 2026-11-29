@@ -16,6 +16,16 @@
       "tintColor": "#B8322A",
       "versions": [
         {
+          "version": "0.31.1",
+          "buildVersion": "0.31.1",
+          "date": "2026-11-29T15:23:03.635Z",
+          "localizedDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 25, rien n'est modifié ni effacé.\n\n- **Export plus compact (Q-50 C, D-913, D-935)** : la configuration du moteur n'est plus répétée dans chaque décision de progression, elle est écrite une fois et restaurée à l'identique à l'import. Mesure sur une base inventée de 12 mois : export complet 19,06 Mio au lieu de 22,74. Tes anciennes archives restent importables.\n- **Plafond d'import relevé à 48 Mio (ADR 0019, D-938)** : 24 mois d'usage soutenu font 38,09 Mio d'export complet, au-delà de l'ancien plafond de 24 Mio. Une archive hostile est refusée sans import partiel (D-939).\n- **iPhone : brouillon du suivi GPS hors de la sauvegarde iCloud (Q-51 B, D-914, D-937)** : le stockage local de l'app (Library/WebKit) est exclu de la sauvegarde iCloud de l'iPhone, comme la base et les sauvegardes locales.\n- **Nettoyage du code hérité (Q-52 A, D-915, D-917 à D-921)** : 10 fichiers retirés (dépôts des objectifs et des espaces, corbeille et état des rappels hérités, trois catalogues de textes jamais affichés). Les 116 fichiers restants de l’ancien banc testent du code toujours utilisé, surtout le moteur de synchro : ils sont gardés (relecture sync-icloud).\n- **Captures** : l'état « Récupération en apprentissage J+3 » est maintenant capturé comme la maquette (BL-163) ; rien ne change à l'écran.\n\nÀ constater (docs/constats-ali.md, section 0.31.1 (données)) : import d'une archive de test de plus de 24 Mio sur l'iPhone (H-46), et le brouillon GPS hors de la sauvegarde iCloud (H-38, C-067).",
+          "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.1/Spartiate.ipa",
+          "size": 10370816,
+          "sha256": "d8ade460ddfb1df6c864bb37dbc0796c11bb8a004bf530f29ab6c4715ddc43d6",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.31.0",
           "buildVersion": "0.31.0",
           "date": "2026-11-29T04:32:07.206Z",
@@ -846,11 +856,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.31.0",
-      "versionDate": "2026-11-29T04:32:07.206Z",
-      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 25, rien n'est modifié ni effacé. Rien ne change à l'écran.\n\n- **Nettoyage du code hérité (D-910 à D-912)** : 21 fichiers retirés : 12 modules de code mort venus de l'ancien projet (import CSV, règles de tâches, listes de la semaine, saisie d'heures…) et leurs 9 tests ; aucun écran ne les utilisait. L'ancien banc de tests passe de 131 à 117 fichiers.\n- **À trancher (Q-52)** : la plupart des 117 fichiers restants testent des entités de l'ancien projet que l'app n'utilise plus ; la question Q-52 de `docs/decisions-a-prendre.md` te propose de retirer ces dépôts hérités et leurs tests comme code mort.\n\nRien de nouveau à constater après cette mise à jour.",
-      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.0/Spartiate.ipa",
-      "size": 10371451,
+      "version": "0.31.1",
+      "versionDate": "2026-11-29T15:23:03.635Z",
+      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 25, rien n'est modifié ni effacé.\n\n- **Export plus compact (Q-50 C, D-913, D-935)** : la configuration du moteur n'est plus répétée dans chaque décision de progression, elle est écrite une fois et restaurée à l'identique à l'import. Mesure sur une base inventée de 12 mois : export complet 19,06 Mio au lieu de 22,74. Tes anciennes archives restent importables.\n- **Plafond d'import relevé à 48 Mio (ADR 0019, D-938)** : 24 mois d'usage soutenu font 38,09 Mio d'export complet, au-delà de l'ancien plafond de 24 Mio. Une archive hostile est refusée sans import partiel (D-939).\n- **iPhone : brouillon du suivi GPS hors de la sauvegarde iCloud (Q-51 B, D-914, D-937)** : le stockage local de l'app (Library/WebKit) est exclu de la sauvegarde iCloud de l'iPhone, comme la base et les sauvegardes locales.\n- **Nettoyage du code hérité (Q-52 A, D-915, D-917 à D-921)** : 10 fichiers retirés (dépôts des objectifs et des espaces, corbeille et état des rappels hérités, trois catalogues de textes jamais affichés). Les 116 fichiers restants de l’ancien banc testent du code toujours utilisé, surtout le moteur de synchro : ils sont gardés (relecture sync-icloud).\n- **Captures** : l'état « Récupération en apprentissage J+3 » est maintenant capturé comme la maquette (BL-163) ; rien ne change à l'écran.\n\nÀ constater (docs/constats-ali.md, section 0.31.1 (données)) : import d'une archive de test de plus de 24 Mio sur l'iPhone (H-46), et le brouillon GPS hors de la sauvegarde iCloud (H-38, C-067).",
+      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.1/Spartiate.ipa",
+      "size": 10370816,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
