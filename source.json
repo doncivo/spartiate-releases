@@ -16,6 +16,16 @@
       "tintColor": "#B8322A",
       "versions": [
         {
+          "version": "0.31.4",
+          "buildVersion": "0.31.4",
+          "date": "2026-11-30T19:28:46.983Z",
+          "localizedDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé.\n\n- **Plus › Appareils et synchro lisible sur le PC (SYNC-0314, D-1001, D-1005)** : avec une synchro en retard, le titre de la liste ne s'écrit plus une lettre par ligne, « Synchroniser » reste horizontal et la phrase ne déborde plus sur le panneau. La liste de Plus, la barre latérale du PC et Aujourd'hui disent « Synchro incomplète depuis plus de 24 h » ; la phrase complète, avec son conseil, reste sur l'écran de synchro et dans le bandeau.\n- **Dossier iCloud « en ligne seulement » (SYNC-0315, D-1006)** : sur le PC, l'app télécharge aussi le début (en-tête) des fichiers de synchro restés dans iCloud, avec les mêmes limites de temps que les autres lectures. L'écran distingue « iCloud arrêté » (ouvre iCloud pour Windows) de « Fichiers en cours de téléchargement depuis iCloud ».\n- **Journaux plus précis (SYNC-0315)** : Plus › Journaux montre le code exact d'une erreur iCloud de Windows (`cloud-win32`, `cloud-ntstatus`, `cloud-hresult`, `root-open-hresult`), le nombre de lectures restées dans iCloud par type au cycle précédent (`cloud-pending-state`, `cloud-pending-head`, `cloud-pending-block`) et `cloud-stopped` quand iCloud était arrêté. Jamais un nom de fichier ni une donnée.\n- **Séparateur de milliers (I18N-0314, D-1004)** : les grandeurs de 1 000 et plus (kcal, pas, m, g, ml) passent toutes par le format français, vérifié à la compilation.\n\nÀ constater : après la mise à jour du PC, Plus › Journaux après quelques minutes ; relève les lignes `cloud-…` et le texte de Plus › Appareils et synchro.",
+          "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.4/Spartiate.ipa",
+          "size": 10344214,
+          "sha256": "f6107042a5d33327b97d8554a55395fca5a121f27f86d9adf260279212725776",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.31.3",
           "buildVersion": "0.31.3",
           "date": "2026-11-29T20:46:24.672Z",
@@ -876,11 +886,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.31.3",
-      "versionDate": "2026-11-29T20:46:24.672Z",
-      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Rien ne change à l'écran.\n\n- **Synchro de l'inventaire du matériel (BL-189, avenant 41 de l'ADR 0011, D-999, D-1000)** : une modification de l'inventaire faite avant la mise à jour 0.30.5 et pas encore envoyée part maintenant avec la version de schéma où elle a été faite. L'appareil à jour garde la liste longue au lieu de la remplacer (l'écart reste inscrit et restaurable). Une marque interne illisible est signalée au journal technique puis effacée, sans perte.\n\nRien de nouveau à constater après cette mise à jour.",
-      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.3/Spartiate.ipa",
-      "size": 10341145,
+      "version": "0.31.4",
+      "versionDate": "2026-11-30T19:28:46.983Z",
+      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé.\n\n- **Plus › Appareils et synchro lisible sur le PC (SYNC-0314, D-1001, D-1005)** : avec une synchro en retard, le titre de la liste ne s'écrit plus une lettre par ligne, « Synchroniser » reste horizontal et la phrase ne déborde plus sur le panneau. La liste de Plus, la barre latérale du PC et Aujourd'hui disent « Synchro incomplète depuis plus de 24 h » ; la phrase complète, avec son conseil, reste sur l'écran de synchro et dans le bandeau.\n- **Dossier iCloud « en ligne seulement » (SYNC-0315, D-1006)** : sur le PC, l'app télécharge aussi le début (en-tête) des fichiers de synchro restés dans iCloud, avec les mêmes limites de temps que les autres lectures. L'écran distingue « iCloud arrêté » (ouvre iCloud pour Windows) de « Fichiers en cours de téléchargement depuis iCloud ».\n- **Journaux plus précis (SYNC-0315)** : Plus › Journaux montre le code exact d'une erreur iCloud de Windows (`cloud-win32`, `cloud-ntstatus`, `cloud-hresult`, `root-open-hresult`), le nombre de lectures restées dans iCloud par type au cycle précédent (`cloud-pending-state`, `cloud-pending-head`, `cloud-pending-block`) et `cloud-stopped` quand iCloud était arrêté. Jamais un nom de fichier ni une donnée.\n- **Séparateur de milliers (I18N-0314, D-1004)** : les grandeurs de 1 000 et plus (kcal, pas, m, g, ml) passent toutes par le format français, vérifié à la compilation.\n\nÀ constater : après la mise à jour du PC, Plus › Journaux après quelques minutes ; relève les lignes `cloud-…` et le texte de Plus › Appareils et synchro.",
+      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.4/Spartiate.ipa",
+      "size": 10344214,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
