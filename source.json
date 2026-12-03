@@ -16,6 +16,16 @@
       "tintColor": "#B8322A",
       "versions": [
         {
+          "version": "0.31.5",
+          "buildVersion": "0.31.5",
+          "date": "2026-12-03T16:13:20.882Z",
+          "localizedDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Rien ne change à l'écran.\n\n- **Journaux : le fichier attendu d'iCloud est nommé (SYNC-0315b)** : la ligne `cloud-pending` de Plus › Journaux donne le nom technique du fichier attendu (`<appareil sur 8 caractères>/<époque>/j-NNNNNNNN.spj`), son type (`segment`, `state`, `snapshot`, `epoch`), sa cause (`absent` : annoncé mais absent du dossier ; `cloud` : resté dans iCloud ; `short` : présent mais plus court que ce que l'autre appareil annonce ; `state` : état illisible ; `epoch` : autre époque), l'endroit où la lecture s'arrête (`at`, segment:enregistrements présents) et ce que l'autre appareil annonce (`head`). Jamais une donnée.\n- **Entrées en trop classées (SYNC-0315b)** : `ignored-segment-copy`, `ignored-state-copy`, `ignored-snapshot-copy`, `ignored-icloud-stub` ou `ignored-other`, une fois par session.\n\nÀ constater : après la mise à jour du PC, Plus › Journaux après quelques minutes ; relève la ligne `cloud-pending` (file, why, at, head) et les lignes `ignored-…`.",
+          "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.5/Spartiate.ipa",
+          "size": 10345283,
+          "sha256": "8372134971ae66de1364d06142d5b4746a4adc8868573d9ec9188968fd41851a",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.31.4",
           "buildVersion": "0.31.4",
           "date": "2026-11-30T19:28:46.983Z",
@@ -886,11 +896,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.31.4",
-      "versionDate": "2026-11-30T19:28:46.983Z",
-      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé.\n\n- **Plus › Appareils et synchro lisible sur le PC (SYNC-0314, D-1001, D-1005)** : avec une synchro en retard, le titre de la liste ne s'écrit plus une lettre par ligne, « Synchroniser » reste horizontal et la phrase ne déborde plus sur le panneau. La liste de Plus, la barre latérale du PC et Aujourd'hui disent « Synchro incomplète depuis plus de 24 h » ; la phrase complète, avec son conseil, reste sur l'écran de synchro et dans le bandeau.\n- **Dossier iCloud « en ligne seulement » (SYNC-0315, D-1006)** : sur le PC, l'app télécharge aussi le début (en-tête) des fichiers de synchro restés dans iCloud, avec les mêmes limites de temps que les autres lectures. L'écran distingue « iCloud arrêté » (ouvre iCloud pour Windows) de « Fichiers en cours de téléchargement depuis iCloud ».\n- **Journaux plus précis (SYNC-0315)** : Plus › Journaux montre le code exact d'une erreur iCloud de Windows (`cloud-win32`, `cloud-ntstatus`, `cloud-hresult`, `root-open-hresult`), le nombre de lectures restées dans iCloud par type au cycle précédent (`cloud-pending-state`, `cloud-pending-head`, `cloud-pending-block`) et `cloud-stopped` quand iCloud était arrêté. Jamais un nom de fichier ni une donnée.\n- **Séparateur de milliers (I18N-0314, D-1004)** : les grandeurs de 1 000 et plus (kcal, pas, m, g, ml) passent toutes par le format français, vérifié à la compilation.\n\nÀ constater : après la mise à jour du PC, Plus › Journaux après quelques minutes ; relève les lignes `cloud-…` et le texte de Plus › Appareils et synchro.",
-      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.4/Spartiate.ipa",
-      "size": 10344214,
+      "version": "0.31.5",
+      "versionDate": "2026-12-03T16:13:20.882Z",
+      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Rien ne change à l'écran.\n\n- **Journaux : le fichier attendu d'iCloud est nommé (SYNC-0315b)** : la ligne `cloud-pending` de Plus › Journaux donne le nom technique du fichier attendu (`<appareil sur 8 caractères>/<époque>/j-NNNNNNNN.spj`), son type (`segment`, `state`, `snapshot`, `epoch`), sa cause (`absent` : annoncé mais absent du dossier ; `cloud` : resté dans iCloud ; `short` : présent mais plus court que ce que l'autre appareil annonce ; `state` : état illisible ; `epoch` : autre époque), l'endroit où la lecture s'arrête (`at`, segment:enregistrements présents) et ce que l'autre appareil annonce (`head`). Jamais une donnée.\n- **Entrées en trop classées (SYNC-0315b)** : `ignored-segment-copy`, `ignored-state-copy`, `ignored-snapshot-copy`, `ignored-icloud-stub` ou `ignored-other`, une fois par session.\n\nÀ constater : après la mise à jour du PC, Plus › Journaux après quelques minutes ; relève la ligne `cloud-pending` (file, why, at, head) et les lignes `ignored-…`.",
+      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.5/Spartiate.ipa",
+      "size": 10345283,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
