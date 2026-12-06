@@ -16,6 +16,16 @@
       "tintColor": "#B8322A",
       "versions": [
         {
+          "version": "0.31.6",
+          "buildVersion": "0.31.6",
+          "date": "2026-12-06T21:11:52.739Z",
+          "localizedDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé.\n\n- **Journaux : ligne `cloud-pending` enfin lisible (SYNC-0316)** : en 0.31.5 elle s'affichait « [masqué] ». Elle donne maintenant `from` (appareil sur 8 caractères), `epoch`, `name` (fichier attendu), `kind`, `why`, `at` et `head` (positions `segment:enregistrement`). Toute autre valeur sous `at` ou `head` reste masquée.\n- **Date de début du cycle (CYCLE-0316)** : « Commencer le cycle » propose « Aujourd'hui » ou « Lundi prochain » ; jamais une date passée. Avant la date, l'écran dit « Le cycle commence le … », aucun jour n'est compté manqué, et « Terminer sans suite » annule le cycle prévu.\n- **Textes d'inactivité (CYCLE-0316)** : la durée de pause dite (« 3 semaines ») est calculée depuis la configuration du moteur, plus écrite en dur.\n\nÀ constater : après la mise à jour du PC, Plus › Journaux après quelques minutes ; relève la ligne `cloud-pending` (from, epoch, name, why, at, head). Les copies « state 2.spx » à « state 5.spx » du dossier du PC peuvent être déplacées hors du dossier (H-48, docs/SYNC-0316.md).",
+          "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.6/Spartiate.ipa",
+          "size": 10346208,
+          "sha256": "565474fa73b96938b3fb1174393e60c451842dc5c167e40cb6f2c863f66472ef",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.31.5",
           "buildVersion": "0.31.5",
           "date": "2026-12-03T16:13:20.882Z",
@@ -896,11 +906,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.31.5",
-      "versionDate": "2026-12-03T16:13:20.882Z",
-      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Rien ne change à l'écran.\n\n- **Journaux : le fichier attendu d'iCloud est nommé (SYNC-0315b)** : la ligne `cloud-pending` de Plus › Journaux donne le nom technique du fichier attendu (`<appareil sur 8 caractères>/<époque>/j-NNNNNNNN.spj`), son type (`segment`, `state`, `snapshot`, `epoch`), sa cause (`absent` : annoncé mais absent du dossier ; `cloud` : resté dans iCloud ; `short` : présent mais plus court que ce que l'autre appareil annonce ; `state` : état illisible ; `epoch` : autre époque), l'endroit où la lecture s'arrête (`at`, segment:enregistrements présents) et ce que l'autre appareil annonce (`head`). Jamais une donnée.\n- **Entrées en trop classées (SYNC-0315b)** : `ignored-segment-copy`, `ignored-state-copy`, `ignored-snapshot-copy`, `ignored-icloud-stub` ou `ignored-other`, une fois par session.\n\nÀ constater : après la mise à jour du PC, Plus › Journaux après quelques minutes ; relève la ligne `cloud-pending` (file, why, at, head) et les lignes `ignored-…`.",
-      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.5/Spartiate.ipa",
-      "size": 10345283,
+      "version": "0.31.6",
+      "versionDate": "2026-12-06T21:11:52.739Z",
+      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé.\n\n- **Journaux : ligne `cloud-pending` enfin lisible (SYNC-0316)** : en 0.31.5 elle s'affichait « [masqué] ». Elle donne maintenant `from` (appareil sur 8 caractères), `epoch`, `name` (fichier attendu), `kind`, `why`, `at` et `head` (positions `segment:enregistrement`). Toute autre valeur sous `at` ou `head` reste masquée.\n- **Date de début du cycle (CYCLE-0316)** : « Commencer le cycle » propose « Aujourd'hui » ou « Lundi prochain » ; jamais une date passée. Avant la date, l'écran dit « Le cycle commence le … », aucun jour n'est compté manqué, et « Terminer sans suite » annule le cycle prévu.\n- **Textes d'inactivité (CYCLE-0316)** : la durée de pause dite (« 3 semaines ») est calculée depuis la configuration du moteur, plus écrite en dur.\n\nÀ constater : après la mise à jour du PC, Plus › Journaux après quelques minutes ; relève la ligne `cloud-pending` (from, epoch, name, why, at, head). Les copies « state 2.spx » à « state 5.spx » du dossier du PC peuvent être déplacées hors du dossier (H-48, docs/SYNC-0316.md).",
+      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.6/Spartiate.ipa",
+      "size": 10346208,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
