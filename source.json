@@ -16,6 +16,16 @@
       "tintColor": "#B8322A",
       "versions": [
         {
+          "version": "0.32.0",
+          "buildVersion": "0.32.0",
+          "date": "2026-12-08T09:29:09.021Z",
+          "localizedDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Première version du lot de refonte des écrans (0.32.0 à 0.32.4) : les six défauts relevés, sans changement d'écran.\n\n- **Séance restée ouverte (FIX-0320a)** : une séance sans activité depuis plus de 24 h affiche un bandeau « Terminer · Abandonner » sur Aujourd'hui et dans la séance ; le chrono ne compte plus au-delà. « Terminer » la clôt à l'heure de sa dernière série, pas à l'heure du geste ; le minuteur de repos s'arrête.\n- **Poids étiqueté (FIX-0320b)** : chaque poids affiché dit « tendance » ou « dernière pesée le … » (Aujourd'hui, Plus › Profil et poids, Progrès › Force, Nutrition › tableau de bord et légende de sa courbe). Aucun calcul changé.\n- **Compléments (FIX-0320b)** : heure, dose et état ne sont plus coupés en fin de ligne (« 14:15 », « 5 g » d'un seul tenant).\n- **Signature SideStore (FIX-0320b)** : la ligne s'intitule « Signature SideStore » ; la valeur reste « Expire le … · dans N jours ».\n- **Plusieurs cycles actifs (FIX-0320c)** : quand un cycle a été commencé sur chaque appareil, une question fermée demande lequel garder (A, B ou Plus tard) ; l'autre est clos à la date de début du cycle gardé, sans jamais clore les deux, même si tu choisis différemment sur le PC et sur l'iPhone.\n- Interne : inventaire de chaque écran avant la refonte et garde « rien ne disparaît » (UI-0320) ; composants ⓘ, › et ⋯ (UI-0320b) ; serde_json 1.0.157 (CI-0320).\n\nÀ constater : une séance laissée ouverte plus de 24 h montre le bandeau et se clôt à l'heure de sa dernière série ; les poids portent leur étiquette ; la ligne Compléments ne coupe plus « 5 g » ; s'il existe deux cycles actifs, la question apparaît sur les deux appareils. Synchro iPhone → PC : cette version ne change rien au blocage en cours (constat dans l'app Fichiers attendu).",
+          "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.32.0/Spartiate.ipa",
+          "size": 10351248,
+          "sha256": "dadff05c509d059d4d8dc904a114639640a1263ccb65d0080001eb3eebfd3be0",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.31.6",
           "buildVersion": "0.31.6",
           "date": "2026-12-06T21:11:52.739Z",
@@ -906,11 +916,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.31.6",
-      "versionDate": "2026-12-06T21:11:52.739Z",
-      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé.\n\n- **Journaux : ligne `cloud-pending` enfin lisible (SYNC-0316)** : en 0.31.5 elle s'affichait « [masqué] ». Elle donne maintenant `from` (appareil sur 8 caractères), `epoch`, `name` (fichier attendu), `kind`, `why`, `at` et `head` (positions `segment:enregistrement`). Toute autre valeur sous `at` ou `head` reste masquée.\n- **Date de début du cycle (CYCLE-0316)** : « Commencer le cycle » propose « Aujourd'hui » ou « Lundi prochain » ; jamais une date passée. Avant la date, l'écran dit « Le cycle commence le … », aucun jour n'est compté manqué, et « Terminer sans suite » annule le cycle prévu.\n- **Textes d'inactivité (CYCLE-0316)** : la durée de pause dite (« 3 semaines ») est calculée depuis la configuration du moteur, plus écrite en dur.\n\nÀ constater : après la mise à jour du PC, Plus › Journaux après quelques minutes ; relève la ligne `cloud-pending` (from, epoch, name, why, at, head). Les copies « state 2.spx » à « state 5.spx » du dossier du PC peuvent être déplacées hors du dossier (H-48, docs/SYNC-0316.md).",
-      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.31.6/Spartiate.ipa",
-      "size": 10346208,
+      "version": "0.32.0",
+      "versionDate": "2026-12-08T09:29:09.021Z",
+      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Première version du lot de refonte des écrans (0.32.0 à 0.32.4) : les six défauts relevés, sans changement d'écran.\n\n- **Séance restée ouverte (FIX-0320a)** : une séance sans activité depuis plus de 24 h affiche un bandeau « Terminer · Abandonner » sur Aujourd'hui et dans la séance ; le chrono ne compte plus au-delà. « Terminer » la clôt à l'heure de sa dernière série, pas à l'heure du geste ; le minuteur de repos s'arrête.\n- **Poids étiqueté (FIX-0320b)** : chaque poids affiché dit « tendance » ou « dernière pesée le … » (Aujourd'hui, Plus › Profil et poids, Progrès › Force, Nutrition › tableau de bord et légende de sa courbe). Aucun calcul changé.\n- **Compléments (FIX-0320b)** : heure, dose et état ne sont plus coupés en fin de ligne (« 14:15 », « 5 g » d'un seul tenant).\n- **Signature SideStore (FIX-0320b)** : la ligne s'intitule « Signature SideStore » ; la valeur reste « Expire le … · dans N jours ».\n- **Plusieurs cycles actifs (FIX-0320c)** : quand un cycle a été commencé sur chaque appareil, une question fermée demande lequel garder (A, B ou Plus tard) ; l'autre est clos à la date de début du cycle gardé, sans jamais clore les deux, même si tu choisis différemment sur le PC et sur l'iPhone.\n- Interne : inventaire de chaque écran avant la refonte et garde « rien ne disparaît » (UI-0320) ; composants ⓘ, › et ⋯ (UI-0320b) ; serde_json 1.0.157 (CI-0320).\n\nÀ constater : une séance laissée ouverte plus de 24 h montre le bandeau et se clôt à l'heure de sa dernière série ; les poids portent leur étiquette ; la ligne Compléments ne coupe plus « 5 g » ; s'il existe deux cycles actifs, la question apparaît sur les deux appareils. Synchro iPhone → PC : cette version ne change rien au blocage en cours (constat dans l'app Fichiers attendu).",
+      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.32.0/Spartiate.ipa",
+      "size": 10351248,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
