@@ -16,6 +16,16 @@
       "tintColor": "#B8322A",
       "versions": [
         {
+          "version": "0.32.2",
+          "buildVersion": "0.32.2",
+          "date": "2026-12-10T12:34:30.631Z",
+          "localizedDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Refonte de quatre écrans du lot 0.32 et de la séance, en une seule publication (D-1034, D-1043). Plus reste tel qu'en 0.32.1 : sa refonte sortira en 0.32.3 (D-1046). Aucun élément n'a disparu : chaque texte, bouton et état de l'ancien écran est vérifié par un test (« rien ne disparaît »).\n\n- **Aujourd'hui (TODAY-0321)** : écran refait sur PC et iPhone ; sur PC, records, « Cette semaine » et État restent derrière « Semaine, records et état » (D-1031).\n- **Progrès (PROG-0322)** : 4 onglets, Séances, Force, Corps, Récup ; Séances s'ouvre par défaut (D-1042).\n- **Nutrition (NUTRI-0322)** : 3 onglets, Journal, Bilan, Plan.\n- **Entraînement (TRAIN-0323)** : 4 onglets, Programme, Journal, Cardio, Bibliothèque (D-1040).\n- **Séance compacte (SEANCE-0323)** : l'exercice terminé se replie et le suivant s'ouvre.\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Aujourd'hui s'affiche refait ; sur le PC, « Semaine, records et état » ouvre records, « Cette semaine » et État.\n- Progrès s'ouvre sur Séances ; Force, Corps et Récup sont accessibles.\n- Nutrition montre Journal, Bilan et Plan ; une saisie du Journal apparaît dans Bilan.\n- Entraînement montre Programme, Journal, Cardio et Bibliothèque.\n- En séance, l'exercice terminé se replie et le suivant s'ouvre.\n- Plus est inchangé : chaque ligne s'ouvre, et « Signature SideStore » affiche « Expire le 16/12 ».",
+          "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.32.2/Spartiate.ipa",
+          "size": 10375405,
+          "sha256": "99711aa0041ac22ec55123bd24866ce2a657c77b4b68e99a4936c30a76cd9ecd",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.32.1",
           "buildVersion": "0.32.1",
           "date": "2026-12-08T15:00:58.271Z",
@@ -926,11 +936,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.32.1",
-      "versionDate": "2026-12-08T15:00:58.271Z",
-      "versionDescription": "**Mets à jour le PC d'abord, puis l'iPhone, le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Version de correctif de la synchro seule (Q-62 = A) ; la refonte des écrans sortira en 0.32.2.\n\n- **Synchro iPhone → PC débloquée (SYNC-0321, BL-218)** : quand un segment clos de l'autre appareil a moins de lignes que son nombre annoncé, ou contient une ligne illisible, le PC le comble par l'instantané le plus récent qui couvre ce trou, au lieu d'attendre sans fin (`why: short`). Rien n'est sauté en silence : sans instantané couvrant, le PC attend en l'écrivant (`segment-gap-uncovered`). Avenant 42 à l'ADR 0011, D-1039.\n- **L'iPhone surveille ses propres segments (SYNC-0321b)** : à chaque cycle, il relit sans téléchargement sa tête et son dernier segment clos ; s'il manque des lignes, il l'écrit (`segment-shrunk`) et publie aussitôt un instantané, sans attendre la règle des 7 jours. Écriture complète sur disque (`F_FULLFSYNC`) des segments, de l'état et des instantanés (D-1041).\n- **Journaux** : une ligne illisible est nommée avec sa raison (`utf8`, `frame`, `decrypt`, `json`) ; une relecture impossible laisse une trace (`segment-reread-failed`, `segment-shrunk-unchecked`), jamais un échec silencieux.\n- Interne : diagnostic des tranches Vitest bloquées en CI (CI-0321, BL-219) ; outil en lecture seule `scripts/sync/inspect-segment.mjs` (nombres seulement).\n\nÀ constater (Plus › Journaux) : sur le PC, `segment-short-gap` puis `segment-gap-resumed` au premier cycle ; la ligne `cloud-pending … \"why\":\"short\"` ne revient plus et l'iPhone passe « À jour » ; les saisies faites sur l'iPhone depuis le 27/11 apparaissent sur le PC. Si `segment-gap-uncovered` apparaît à la place, ouvre l'iPhone mis à jour au premier plan (instantané publié au premier cycle), puis relance le PC. Cause de la perte de lignes non prouvée (H-50, H-51) : `inspect-segment` les départage.",
-      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.32.1/Spartiate.ipa",
-      "size": 10356828,
+      "version": "0.32.2",
+      "versionDate": "2026-12-10T12:34:30.631Z",
+      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Refonte de quatre écrans du lot 0.32 et de la séance, en une seule publication (D-1034, D-1043). Plus reste tel qu'en 0.32.1 : sa refonte sortira en 0.32.3 (D-1046). Aucun élément n'a disparu : chaque texte, bouton et état de l'ancien écran est vérifié par un test (« rien ne disparaît »).\n\n- **Aujourd'hui (TODAY-0321)** : écran refait sur PC et iPhone ; sur PC, records, « Cette semaine » et État restent derrière « Semaine, records et état » (D-1031).\n- **Progrès (PROG-0322)** : 4 onglets, Séances, Force, Corps, Récup ; Séances s'ouvre par défaut (D-1042).\n- **Nutrition (NUTRI-0322)** : 3 onglets, Journal, Bilan, Plan.\n- **Entraînement (TRAIN-0323)** : 4 onglets, Programme, Journal, Cardio, Bibliothèque (D-1040).\n- **Séance compacte (SEANCE-0323)** : l'exercice terminé se replie et le suivant s'ouvre.\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Aujourd'hui s'affiche refait ; sur le PC, « Semaine, records et état » ouvre records, « Cette semaine » et État.\n- Progrès s'ouvre sur Séances ; Force, Corps et Récup sont accessibles.\n- Nutrition montre Journal, Bilan et Plan ; une saisie du Journal apparaît dans Bilan.\n- Entraînement montre Programme, Journal, Cardio et Bibliothèque.\n- En séance, l'exercice terminé se replie et le suivant s'ouvre.\n- Plus est inchangé : chaque ligne s'ouvre, et « Signature SideStore » affiche « Expire le 16/12 ».",
+      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.32.2/Spartiate.ipa",
+      "size": 10375405,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
