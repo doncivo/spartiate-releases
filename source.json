@@ -16,6 +16,16 @@
       "tintColor": "#B8322A",
       "versions": [
         {
+          "version": "0.32.3",
+          "buildVersion": "0.32.3",
+          "date": "2026-12-14T13:21:39.184Z",
+          "localizedDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Refonte de Plus (sortie de la 0.32.2, D-1046) et correctifs d'affichage des constats PC de la 0.32.2 (D-1059).\n\n- **Plus (PLUS-0324)** : carte « État de l'app » en tête, puis six lignes (Profil et poids, Matériel, Sources et synchro, Réglages, Données, À propos) ; zone Avancé en bas, en rouge, avec un mot à taper avant Repartir de zéro (EFFACER), Oublier le dossier iCloud Drive (OUBLIER) et Réinitialiser la synchronisation (RÉINITIALISER). Sur PC, la ligne ouvre son panneau à droite. Rien n'a disparu : 717 des 719 éléments de l'ancien écran sont vérifiés par un test qui échoue quand l'élément est modifié ; 2 sont écartés avec leur motif.\n- **Nutrition et Entraînement** : un seul titre (BL-231) ; les ⓘ isolés de Plan et Journal rattachés à leur libellé (BL-232).\n- **Journal de Nutrition** : macros en « X g restants sur N » ou « X / N g », trois macros (BL-233) ; **Bilan** : une seule phrase de couverture (BL-234).\n- **Progrès › Séances** : la semaine affichée est nommée (semaine dernière avec ses dates, ou semaine en cours) (BL-235).\n- **Aujourd'hui** : « Prochaine séance : … (prévue <jour>) » quand le jour prévu est passé (BL-236).\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Plus montre la carte « État de l'app », puis les six lignes ; chaque ligne s'ouvre (PC : panneau à droite).\n- Zone Avancé : « Repartir de zéro » reste inactif tant que EFFACER n'est pas tapé ; **ne confirme pas** (remise à zéro prévue le 20/12, D-1069).\n- Sur l'iPhone, « Signature SideStore » affiche sa date d'expiration ; sur le PC, ni Face ID ni Signature SideStore, mais Raccourcis clavier et Démarrer avec Windows.\n- Nutrition et Entraînement n'ont qu'un titre ; Journal montre les trois macros ; Bilan dit une seule phrase de couverture.\n- Progrès › Séances nomme la semaine affichée ; Aujourd'hui dit « (prévue <jour>) » si la séance prévue est passée.",
+          "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.32.3/Spartiate.ipa",
+          "size": 10379458,
+          "sha256": "453fcee2558c7fbd34a4ad57e180dbd40521623900d536746b7c3445a8bac7f8",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.32.2",
           "buildVersion": "0.32.2",
           "date": "2026-12-10T12:34:30.631Z",
@@ -936,11 +946,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.32.2",
-      "versionDate": "2026-12-10T12:34:30.631Z",
-      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Refonte de quatre écrans du lot 0.32 et de la séance, en une seule publication (D-1034, D-1043). Plus reste tel qu'en 0.32.1 : sa refonte sortira en 0.32.3 (D-1046). Aucun élément n'a disparu : chaque texte, bouton et état de l'ancien écran est vérifié par un test (« rien ne disparaît »).\n\n- **Aujourd'hui (TODAY-0321)** : écran refait sur PC et iPhone ; sur PC, records, « Cette semaine » et État restent derrière « Semaine, records et état » (D-1031).\n- **Progrès (PROG-0322)** : 4 onglets, Séances, Force, Corps, Récup ; Séances s'ouvre par défaut (D-1042).\n- **Nutrition (NUTRI-0322)** : 3 onglets, Journal, Bilan, Plan.\n- **Entraînement (TRAIN-0323)** : 4 onglets, Programme, Journal, Cardio, Bibliothèque (D-1040).\n- **Séance compacte (SEANCE-0323)** : l'exercice terminé se replie et le suivant s'ouvre.\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Aujourd'hui s'affiche refait ; sur le PC, « Semaine, records et état » ouvre records, « Cette semaine » et État.\n- Progrès s'ouvre sur Séances ; Force, Corps et Récup sont accessibles.\n- Nutrition montre Journal, Bilan et Plan ; une saisie du Journal apparaît dans Bilan.\n- Entraînement montre Programme, Journal, Cardio et Bibliothèque.\n- En séance, l'exercice terminé se replie et le suivant s'ouvre.\n- Plus est inchangé : chaque ligne s'ouvre, et « Signature SideStore » affiche « Expire le 16/12 ».",
-      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.32.2/Spartiate.ipa",
-      "size": 10375405,
+      "version": "0.32.3",
+      "versionDate": "2026-12-14T13:21:39.184Z",
+      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 27, rien n'est modifié ni effacé. Refonte de Plus (sortie de la 0.32.2, D-1046) et correctifs d'affichage des constats PC de la 0.32.2 (D-1059).\n\n- **Plus (PLUS-0324)** : carte « État de l'app » en tête, puis six lignes (Profil et poids, Matériel, Sources et synchro, Réglages, Données, À propos) ; zone Avancé en bas, en rouge, avec un mot à taper avant Repartir de zéro (EFFACER), Oublier le dossier iCloud Drive (OUBLIER) et Réinitialiser la synchronisation (RÉINITIALISER). Sur PC, la ligne ouvre son panneau à droite. Rien n'a disparu : 717 des 719 éléments de l'ancien écran sont vérifiés par un test qui échoue quand l'élément est modifié ; 2 sont écartés avec leur motif.\n- **Nutrition et Entraînement** : un seul titre (BL-231) ; les ⓘ isolés de Plan et Journal rattachés à leur libellé (BL-232).\n- **Journal de Nutrition** : macros en « X g restants sur N » ou « X / N g », trois macros (BL-233) ; **Bilan** : une seule phrase de couverture (BL-234).\n- **Progrès › Séances** : la semaine affichée est nommée (semaine dernière avec ses dates, ou semaine en cours) (BL-235).\n- **Aujourd'hui** : « Prochaine séance : … (prévue <jour>) » quand le jour prévu est passé (BL-236).\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Plus montre la carte « État de l'app », puis les six lignes ; chaque ligne s'ouvre (PC : panneau à droite).\n- Zone Avancé : « Repartir de zéro » reste inactif tant que EFFACER n'est pas tapé ; **ne confirme pas** (remise à zéro prévue le 20/12, D-1069).\n- Sur l'iPhone, « Signature SideStore » affiche sa date d'expiration ; sur le PC, ni Face ID ni Signature SideStore, mais Raccourcis clavier et Démarrer avec Windows.\n- Nutrition et Entraînement n'ont qu'un titre ; Journal montre les trois macros ; Bilan dit une seule phrase de couverture.\n- Progrès › Séances nomme la semaine affichée ; Aujourd'hui dit « (prévue <jour>) » si la séance prévue est passée.",
+      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.32.3/Spartiate.ipa",
+      "size": 10379458,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
