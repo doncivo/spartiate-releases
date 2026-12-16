@@ -16,6 +16,16 @@
       "tintColor": "#B8322A",
       "versions": [
         {
+          "version": "0.34.2",
+          "buildVersion": "0.34.2",
+          "date": "2026-12-16T22:56:56.884Z",
+          "localizedDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 28, rien n'est modifié ni effacé. Troisième publication du lot 0.34 (une par fonction, D-1072).\n\n- **Carte du corps et Équilibre des mouvements (CARTE-0340, BL-224)** : sur Aujourd'hui, une ligne repliable « Par muscle » dans la carte Récupération (silhouette face et dos, 11 zones ; chaque muscle avec son pourcentage, son état « à ménager » sous 50 %, « en récupération » ou « récupéré », et l'heure prévue du 100 % ; zone sans séance : « pas de séance récente »). Dans Progrès › Séances, la carte du volume de la dernière semaine complète face à la plage de 10 à 20 séries, en tête de « Volume par muscle », puis « Équilibre des mouvements » : poussée/tirage et haut/bas sur les 4 dernières semaines complètes, en séries et en parts, sans jugement. Chaque état est aussi écrit en texte, jamais par la couleur seule (D-1238 à D-1243).\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Aujourd'hui › Récupération › « Par muscle » : la carte s'ouvre, chaque muscle a sa ligne de texte.\n- Progrès › Séances : la carte du volume puis « Équilibre des mouvements » ; avec peu de séances, « pas assez de séances ».",
+          "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.34.2/Spartiate.ipa",
+          "size": 10415769,
+          "sha256": "cc9f27b8e8ed2cff8604d354b62b054b31d81b2a5929498cf5c3f73cbbd27dc1",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.34.1",
           "buildVersion": "0.34.1",
           "date": "2026-12-16T22:17:54.302Z",
@@ -976,11 +986,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.34.1",
-      "versionDate": "2026-12-16T22:17:54.302Z",
-      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 28, rien n'est modifié ni effacé. Deuxième publication du lot 0.34 (une par fonction, D-1072).\n\n- **« Copier le résumé de la semaine » (RESUME-0340, BL-226)** : dans Progrès › Séances, bloc du bilan, sous les conseils. Copie dans le presse-papiers un texte simple de tes séances des 7 derniers jours, aujourd'hui compris : une ligne par exercice, chaque série écrite une à une (charge, répétitions, RIR), records de la semaine ; séances closes et séries validées seulement, échauffements et notes exclus, décharges marquées « (décharge) ». Séances seules : aucune donnée corporelle, rien n'est envoyé (D-1054, D-1231 à D-1237, D-1280).\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Progrès › Séances › « Copier le résumé de la semaine » : « Résumé copié : colle-le dans ta conversation avec Claude. » ; le texte collé liste tes séances des 7 derniers jours, sans poids, sommeil ni mensurations (copie dans la WebView de l'iPhone non prouvée tant que tu ne l'as pas vue).",
-      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.34.1/Spartiate.ipa",
-      "size": 10409602,
+      "version": "0.34.2",
+      "versionDate": "2026-12-16T22:56:56.884Z",
+      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 28, rien n'est modifié ni effacé. Troisième publication du lot 0.34 (une par fonction, D-1072).\n\n- **Carte du corps et Équilibre des mouvements (CARTE-0340, BL-224)** : sur Aujourd'hui, une ligne repliable « Par muscle » dans la carte Récupération (silhouette face et dos, 11 zones ; chaque muscle avec son pourcentage, son état « à ménager » sous 50 %, « en récupération » ou « récupéré », et l'heure prévue du 100 % ; zone sans séance : « pas de séance récente »). Dans Progrès › Séances, la carte du volume de la dernière semaine complète face à la plage de 10 à 20 séries, en tête de « Volume par muscle », puis « Équilibre des mouvements » : poussée/tirage et haut/bas sur les 4 dernières semaines complètes, en séries et en parts, sans jugement. Chaque état est aussi écrit en texte, jamais par la couleur seule (D-1238 à D-1243).\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Aujourd'hui › Récupération › « Par muscle » : la carte s'ouvre, chaque muscle a sa ligne de texte.\n- Progrès › Séances : la carte du volume puis « Équilibre des mouvements » ; avec peu de séances, « pas assez de séances ».",
+      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.34.2/Spartiate.ipa",
+      "size": 10415769,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
