@@ -16,6 +16,16 @@
       "tintColor": "#B8322A",
       "versions": [
         {
+          "version": "0.34.3",
+          "buildVersion": "0.34.3",
+          "date": "2026-12-17T23:35:12.172Z",
+          "localizedDescription": "**Schéma 29 : mettre à jour le PC et l'iPhone le même jour, avant toute saisie.** Migration 0029 : une table synchronisée porte les liens vidéo que tu choisis ; rien n'est modifié ni effacé, et une sauvegarde est faite avant la migration. Un appareil resté en 0.34.2 garde les liens reçus de côté sans les afficher et les retrouve après sa mise à jour. Quatrième publication du lot 0.34 (une par fonction, D-1072).\n\n- **Vidéos d'exercices par lien (VIDEO-0340, BL-222)** : chaque exercice de la bibliothèque (196) a un bouton « Vidéo » qui ouvre une recherche YouTube dans le navigateur, sur la fiche et en séance (D-1194 à D-1198). Sur la fiche, « Changer le lien » ouvre le champ « Lien vidéo (https) » ; « Revenir au lien proposé » (ou « Retirer le lien » pour un exercice que tu as créé). Un lien qui ne commence pas par https:// est refusé : « Le lien doit commencer par https:// » (D-1316). Le lien choisi est synchronisé entre le PC et l'iPhone (D-1195) et effacé par la remise à zéro (D-1282).\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Une fiche d'exercice › « Vidéo » : le navigateur s'ouvre sur la recherche YouTube de l'exercice.\n- « Changer le lien » avec une adresse en http : le message « Le lien doit commencer par https:// » ; avec une adresse https : le lien est gardé, et visible sur l'autre appareil après la synchro.",
+          "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.34.3/Spartiate.ipa",
+          "size": 10460253,
+          "sha256": "5fd5a40dc4abfaedb0f44c619ef6df45935ce84a4d08956e5b35fa048d3e3356",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.34.2",
           "buildVersion": "0.34.2",
           "date": "2026-12-16T22:56:56.884Z",
@@ -986,11 +996,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.34.2",
-      "versionDate": "2026-12-16T22:56:56.884Z",
-      "versionDescription": "**Mets à jour le PC et l'iPhone le même jour.** Aucune migration : ta base reste au schéma 28, rien n'est modifié ni effacé. Troisième publication du lot 0.34 (une par fonction, D-1072).\n\n- **Carte du corps et Équilibre des mouvements (CARTE-0340, BL-224)** : sur Aujourd'hui, une ligne repliable « Par muscle » dans la carte Récupération (silhouette face et dos, 11 zones ; chaque muscle avec son pourcentage, son état « à ménager » sous 50 %, « en récupération » ou « récupéré », et l'heure prévue du 100 % ; zone sans séance : « pas de séance récente »). Dans Progrès › Séances, la carte du volume de la dernière semaine complète face à la plage de 10 à 20 séries, en tête de « Volume par muscle », puis « Équilibre des mouvements » : poussée/tirage et haut/bas sur les 4 dernières semaines complètes, en séries et en parts, sans jugement. Chaque état est aussi écrit en texte, jamais par la couleur seule (D-1238 à D-1243).\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Aujourd'hui › Récupération › « Par muscle » : la carte s'ouvre, chaque muscle a sa ligne de texte.\n- Progrès › Séances : la carte du volume puis « Équilibre des mouvements » ; avec peu de séances, « pas assez de séances ».",
-      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.34.2/Spartiate.ipa",
-      "size": 10415769,
+      "version": "0.34.3",
+      "versionDate": "2026-12-17T23:35:12.172Z",
+      "versionDescription": "**Schéma 29 : mettre à jour le PC et l'iPhone le même jour, avant toute saisie.** Migration 0029 : une table synchronisée porte les liens vidéo que tu choisis ; rien n'est modifié ni effacé, et une sauvegarde est faite avant la migration. Un appareil resté en 0.34.2 garde les liens reçus de côté sans les afficher et les retrouve après sa mise à jour. Quatrième publication du lot 0.34 (une par fonction, D-1072).\n\n- **Vidéos d'exercices par lien (VIDEO-0340, BL-222)** : chaque exercice de la bibliothèque (196) a un bouton « Vidéo » qui ouvre une recherche YouTube dans le navigateur, sur la fiche et en séance (D-1194 à D-1198). Sur la fiche, « Changer le lien » ouvre le champ « Lien vidéo (https) » ; « Revenir au lien proposé » (ou « Retirer le lien » pour un exercice que tu as créé). Un lien qui ne commence pas par https:// est refusé : « Le lien doit commencer par https:// » (D-1316). Le lien choisi est synchronisé entre le PC et l'iPhone (D-1195) et effacé par la remise à zéro (D-1282).\n\nÀ constater, sur le PC puis sur l'iPhone :\n\n- Une fiche d'exercice › « Vidéo » : le navigateur s'ouvre sur la recherche YouTube de l'exercice.\n- « Changer le lien » avec une adresse en http : le message « Le lien doit commencer par https:// » ; avec une adresse https : le lien est gardé, et visible sur l'autre appareil après la synchro.",
+      "downloadURL": "https://github.com/doncivo/spartiate-releases/releases/download/ios-v0.34.3/Spartiate.ipa",
+      "size": 10460253,
       "appPermissions": {
         "entitlements": [],
         "privacy": {
